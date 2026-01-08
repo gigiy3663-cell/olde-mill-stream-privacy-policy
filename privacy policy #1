@@ -1,0 +1,190 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Privacy Policy | Olde Mill Stream RV Resort App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for the Olde Mill Stream RV Resort mobile application.">
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #333;
+    }
+    h1, h2 {
+      color: #2c3e50;
+    }
+    h1 {
+      margin-bottom: 10px;
+    }
+    h2 {
+      margin-top: 30px;
+    }
+    ul {
+      margin-left: 20px;
+    }
+    footer {
+      margin-top: 50px;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Privacy Policy</h1>
+  <p><strong>Olde Mill Stream RV Resort App</strong></p>
+  <p><strong>Effective Date:</strong> January 8, 2026</p>
+
+  <p>
+    This Privacy Policy explains how Olde Mill Stream RV Resort (“Olde Mill Stream,”
+    “we,” “us,” or “our”) collects, uses, and protects user information through the
+    Olde Mill Stream RV Resort mobile application (“App”), in accordance with Google
+    Play User Data policies.
+  </p>
+
+  <h2>1. Information We Collect</h2>
+
+  <h3>a. Personal Information You Provide</h3>
+  <p>
+    When using the App, you may voluntarily provide:
+  </p>
+  <ul>
+    <li>Name</li>
+    <li>Email address</li>
+    <li>Phone number</li>
+    <li>Site number or reservation-related details</li>
+    <li>Messages or inquiries submitted through the App</li>
+  </ul>
+  <p>
+    This information is used only to support park operations and guest communication.
+  </p>
+
+  <h3>b. Automatically Collected Information</h3>
+  <p>
+    The App may collect limited technical and usage data, including:
+  </p>
+  <ul>
+    <li>Device type and operating system</li>
+    <li>App interaction data (such as features used)</li>
+    <li>Crash reports and performance diagnostics</li>
+  </ul>
+  <p>
+    This information is used strictly to maintain, secure, and improve App functionality.
+  </p>
+
+  <h3>c. Push Notifications</h3>
+  <p>
+    If you choose to enable notifications, the App may send messages related to:
+  </p>
+  <ul>
+    <li>Park announcements</li>
+    <li>Events and activities</li>
+    <li>Maintenance or safety alerts</li>
+    <li>Reservation-related reminders</li>
+  </ul>
+  <p>
+    Notifications are optional and can be disabled at any time through your device settings.
+  </p>
+
+  <h2>2. How We Use Your Information</h2>
+  <p>
+    We use collected information to:
+  </p>
+  <ul>
+    <li>Provide and operate App features</li>
+    <li>Communicate important park-related updates</li>
+    <li>Respond to questions or service requests</li>
+    <li>Improve App reliability and performance</li>
+    <li>Maintain the safety and integrity of the App</li>
+  </ul>
+  <p>
+    We do not use personal data for third-party advertising or sell user data.
+  </p>
+
+  <h2>3. Data Sharing and Disclosure</h2>
+  <p>
+    Olde Mill Stream RV Resort does not sell, rent, or share personal information
+    for advertising or marketing purposes.
+  </p>
+  <p>
+    Information may be shared only:
+  </p>
+  <ul>
+    <li>When required by law</li>
+    <li>To protect the rights, safety, or property of Olde Mill Stream RV Resort, its users, or guests</li>
+    <li>With trusted service providers who assist in operating the App, under strict confidentiality obligations</li>
+  </ul>
+
+  <h2>4. Data Security</h2>
+  <p>
+    We implement reasonable administrative and technical safeguards to protect user
+    data from unauthorized access, disclosure, or misuse. However, no electronic
+    system can be guaranteed to be completely secure.
+  </p>
+
+  <h2>5. Data Retention</h2>
+  <p>
+    Personal information is retained only as long as necessary to:
+  </p>
+  <ul>
+    <li>Provide App services</li>
+    <li>Fulfill operational needs</li>
+    <li>Comply with legal requirements</li>
+  </ul>
+  <p>
+    Data that is no longer required is securely deleted.
+  </p>
+
+  <h2>6. Children’s Privacy</h2>
+  <p>
+    The App is not intended for children under the age of 13. We do not knowingly
+    collect personal information from children. If such data is discovered, it will
+    be promptly deleted.
+  </p>
+
+  <h2>7. User Choices and Controls</h2>
+  <p>
+    You may:
+  </p>
+  <ul>
+    <li>Choose not to provide optional personal information</li>
+    <li>Disable push notifications in your device settings</li>
+    <li>Request access, correction, or deletion of your personal data</li>
+    <li>Stop using the App at any time</li>
+  </ul>
+
+  <h2>8. Third-Party Services</h2>
+  <p>
+    The App may include links to third-party websites or services. Olde Mill Stream
+    RV Resort is not responsible for the privacy practices or content of those
+    third parties.
+  </p>
+
+  <h2>9. Changes to This Privacy Policy</h2>
+  <p>
+    We may update this Privacy Policy from time to time. Any changes will be reflected
+    on this page, and the effective date will be updated accordingly.
+  </p>
+
+  <h2>10. Contact Information</h2>
+  <p>
+    If you have questions or concerns about this Privacy Policy or how your information
+    is handled, please contact:
+  </p>
+  <p>
+    <strong>Olde Mill Stream RV Resort</strong><br>
+    Email: gigiy.3663@gmail.com<br>
+    Phone: +1 352-636-4933
+  </p>
+
+  <footer>
+    <p>© 2026 Olde Mill Stream RV Resort. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
